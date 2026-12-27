@@ -30,16 +30,17 @@ def load_resources():
     spark = SparkSession.builder \
         .appName("AppendixCancerDemo") \
         .config("spark.ui.showConsoleProgress", "false") \
+        .config("spark.driver.memory", "512m") \
         .config("spark.driver.extraJavaOptions", java_opts) \
         .config("spark.executor.extraJavaOptions", java_opts) \
         .getOrCreate()
     spark.sparkContext.setLogLevel("ERROR")
 
     models = {
-        "Logistic Regression":    PipelineModel.load(os.path.join(HERE, "logistic_regression_model")),
-        "Random Forest":          PipelineModel.load(os.path.join(HERE, "random_forest_model")),
-        "GBT Classifier":         PipelineModel.load(os.path.join(HERE, "gbt_model")),
-        "Positive-Weighted RF":   PipelineModel.load(os.path.join(HERE, "rf_model_positive_weighted")),
+        "Logistic Regression":    PipelineModel.load(os.path.join(HERE, "trained_models", "logistic_regression_model")),
+        "Random Forest":          PipelineModel.load(os.path.join(HERE, "trained_models", "random_forest_model")),
+        "GBT Classifier":         PipelineModel.load(os.path.join(HERE, "trained_models", "gbt_model")),
+        "Positive-Weighted RF":   PipelineModel.load(os.path.join(HERE, "trained_models", "rf_model_positive_weighted")),
     }
     return spark, models
 

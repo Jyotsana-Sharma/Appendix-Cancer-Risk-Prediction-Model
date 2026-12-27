@@ -1,21 +1,4 @@
-# Core Spark
-pyspark>=3.5.0
-
-# Streamlit app
 streamlit>=1.30.0
-
-# Data manipulation & numerics
+pyspark>=3.5.0
 pandas>=2.0.0
 numpy>=1.24.0
-
-# Machine learning utilities
-imbalanced-learn>=0.11.0
-scipy>=1.11.0
-
-# Visualization
-matplotlib>=3.7.0
-seaborn>=0.12.0
-
-# Jupyter notebooks
-jupyter>=1.0.0
-ipywidgets>=8.0.0
