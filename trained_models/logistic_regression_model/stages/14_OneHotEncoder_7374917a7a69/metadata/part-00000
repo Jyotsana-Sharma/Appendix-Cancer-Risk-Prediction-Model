@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836108719,"sparkVersion":"3.5.1","uid":"OneHotEncoder_7374917a7a69","paramMap":{"outputCol":"Smoking_Status_encoded","inputCol":"Smoking_Status_index"},"defaultParamMap":{"outputCol":"OneHotEncoder_7374917a7a69__output","dropLast":true,"handleInvalid":"error"}}

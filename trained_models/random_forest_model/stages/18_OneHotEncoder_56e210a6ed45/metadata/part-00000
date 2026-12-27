@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836136044,"sparkVersion":"3.5.1","uid":"OneHotEncoder_56e210a6ed45","paramMap":{"inputCol":"Chronic_Diseases_index","outputCol":"Chronic_Diseases_encoded"},"defaultParamMap":{"handleInvalid":"error","outputCol":"OneHotEncoder_56e210a6ed45__output","dropLast":true}}

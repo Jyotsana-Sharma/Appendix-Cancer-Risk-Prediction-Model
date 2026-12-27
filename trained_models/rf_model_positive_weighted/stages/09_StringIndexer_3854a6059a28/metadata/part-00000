@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1777836118403,"sparkVersion":"3.5.1","uid":"StringIndexer_3854a6059a28","paramMap":{"inputCol":"Radiation_Exposure","handleInvalid":"keep","outputCol":"Radiation_Exposure_index"},"defaultParamMap":{"stringOrderType":"frequencyDesc","handleInvalid":"error","outputCol":"StringIndexer_3854a6059a28__output"}}

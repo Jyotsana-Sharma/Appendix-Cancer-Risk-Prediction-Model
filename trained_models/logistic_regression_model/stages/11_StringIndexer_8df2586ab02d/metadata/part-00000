@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1777836106841,"sparkVersion":"3.5.1","uid":"StringIndexer_8df2586ab02d","paramMap":{"inputCol":"Symptom_Severity","outputCol":"Symptom_Severity_index","handleInvalid":"keep"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_8df2586ab02d__output","stringOrderType":"frequencyDesc"}}

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836111725,"sparkVersion":"3.5.1","uid":"OneHotEncoder_c490a263939c","paramMap":{"inputCol":"Previous_Cancers_index","outputCol":"Previous_Cancers_encoded"},"defaultParamMap":{"outputCol":"OneHotEncoder_c490a263939c__output","dropLast":true,"handleInvalid":"error"}}

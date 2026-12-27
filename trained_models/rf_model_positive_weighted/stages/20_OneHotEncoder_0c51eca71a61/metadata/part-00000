@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836122414,"sparkVersion":"3.5.1","uid":"OneHotEncoder_0c51eca71a61","paramMap":{"outputCol":"Diet_Type_encoded","inputCol":"Diet_Type_index"},"defaultParamMap":{"handleInvalid":"error","outputCol":"OneHotEncoder_0c51eca71a61__output","dropLast":true}}

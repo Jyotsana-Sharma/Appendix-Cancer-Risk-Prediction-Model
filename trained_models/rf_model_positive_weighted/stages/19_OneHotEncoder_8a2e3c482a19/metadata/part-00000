@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836122139,"sparkVersion":"3.5.1","uid":"OneHotEncoder_8a2e3c482a19","paramMap":{"inputCol":"Physical_Activity_Level_index","outputCol":"Physical_Activity_Level_encoded"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_8a2e3c482a19__output"}}

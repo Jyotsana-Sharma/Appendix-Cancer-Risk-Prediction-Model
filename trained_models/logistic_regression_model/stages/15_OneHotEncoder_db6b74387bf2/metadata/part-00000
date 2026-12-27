@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1777836109164,"sparkVersion":"3.5.1","uid":"OneHotEncoder_db6b74387bf2","paramMap":{"outputCol":"Alcohol_Consumption_encoded","inputCol":"Alcohol_Consumption_index"},"defaultParamMap":{"dropLast":true,"outputCol":"OneHotEncoder_db6b74387bf2__output","handleInvalid":"error"}}
